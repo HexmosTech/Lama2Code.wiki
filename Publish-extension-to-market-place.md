@@ -1,6 +1,6 @@
-- **Install**: npm install -g vsce
-- **Login**: vsce login hexmos
-- **Packege**:  vsce package
-- **Publish**: vsce publish
+1. **Install**: `npm install -g vsce`
+1. **Login**: `vsce login hexmos`
+1. **Packege**:  `vsce package`
+1. **Publish**: `vsce publish`
 
-- _Token is in keepass_
+1. _Token is in keepass_
