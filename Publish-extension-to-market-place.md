@@ -36,7 +36,6 @@ Bump Y for new features or serious updates.
 Bump X for some major/fundamental change; or a bunch of changes together
 
 
-# To create a new release
 
 tag your latest commit as follows:
 
@@ -67,7 +66,8 @@ Click "Publish release"
 
 Open the release list to verify that the latest tag is indeed the latest release. If not, tick "Set as latest release" again (IMPORTANT)
 
-Finally, to test whether the release is successful in the market place and update should have been prompting in vscode extension:
+
+Finally, to test whether the release is successful in the market place an update should have been prompted in vs code extension:
 
 https://marketplace.visualstudio.com/items?itemName=hexmos.Lama2
 
